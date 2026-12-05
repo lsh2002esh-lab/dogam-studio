@@ -39,6 +39,14 @@ export const works = [
     accent: 'from-mint-100 to-white',
     image: './images/works/brandcop.jpg',
   },
+  {
+    title: '게임 제작',
+    category: '일상 시뮬레이션',
+    description: '영등포역을 배경으로 대화, 공부, 휴식 중 무엇을 할지 고르고 하루 일정을 꾸리는 픽셀아트 게임 콘셉트.',
+    tag: 'Game Production',
+    accent: 'from-mint-100 to-white',
+    image: './images/works/game-production.png',
+  },
 ];
 
 export const identities = ['Observation', 'Archive', 'Character', 'Story', 'Human'];
