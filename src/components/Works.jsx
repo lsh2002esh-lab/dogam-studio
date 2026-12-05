@@ -18,7 +18,7 @@ export default function Works() {
             <h2 className="mt-4 text-4xl font-black leading-tight sm:text-6xl">Portfolio Archive</h2>
           </div>
           <div className="flex max-w-md flex-wrap gap-2">
-            {['#웹 예능', '#단편영화', '#인터뷰', '#브랜드협업', '#게임 제작'].map((tag) => (
+            {['#웹 예능', '#단편영화', '#인터뷰', '#브랜드협업', '#GameProduction'].map((tag) => (
               <span
                 key={tag}
                 className="border border-zinc-200 bg-white px-3 py-2 text-sm font-black text-zinc-700"
