@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion';
-import { MapPin, Mail, MessageCircle } from 'lucide-react';
+import { MapPin, MessageCircle } from 'lucide-react';
 
-const email = 'marya20@daum.net';
 const mapSrc =
   'https://www.google.com/maps?q=%EC%84%9C%EC%9A%B8%EC%8A%A4%ED%80%98%EC%96%B4&output=embed';
 
@@ -54,22 +53,14 @@ export default function Contact() {
               프로젝트 문의, 포맷 개발, 외주 제작, 판권 상담을 함께 논의합니다.
             </p>
 
-            <div className="mt-8 grid gap-3">
-              <a
-                href={`mailto:${email}`}
-                className="flex items-center gap-3 border border-white/10 px-4 py-4 text-sm font-bold transition hover:border-mint-300 hover:text-mint-300"
-              >
-                <Mail size={18} />
-                {email}
-              </a>
-              <a
-                href={`mailto:${email}?subject=${encodeURIComponent('도감 스튜디오 프로젝트 문의')}`}
-                className="mt-3 inline-flex items-center justify-center gap-2 bg-mint-300 px-5 py-4 text-sm font-black text-ink transition hover:bg-white"
-              >
-                <MessageCircle size={18} />
-                프로젝트 문의하기
-              </a>
-            </div>
+            <button
+              type="button"
+              disabled
+              className="mt-8 inline-flex w-full items-center justify-center gap-2 bg-mint-300 px-5 py-4 text-sm font-black text-ink"
+            >
+              <MessageCircle size={18} />
+              프로젝트 문의하기
+            </button>
           </div>
         </motion.div>
       </div>
