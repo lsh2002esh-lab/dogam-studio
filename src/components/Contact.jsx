@@ -1,8 +1,9 @@
 import { motion } from 'framer-motion';
 import { MapPin, MessageCircle } from 'lucide-react';
 
-const mapSrc =
-  'https://www.google.com/maps?q=%EC%84%9C%EC%9A%B8%EC%8A%A4%ED%80%98%EC%96%B4&output=embed';
+const officeName = '오투타워';
+const officeAddress = '서울 영등포구 의사당대로 83';
+const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(`${officeAddress} ${officeName}`)}&output=embed`;
 
 export default function Contact() {
   return (
@@ -30,7 +31,7 @@ export default function Contact() {
         >
           <div className="overflow-hidden border border-ink/12 bg-white">
             <iframe
-              title="도감 스튜디오 위치 - 서울스퀘어"
+              title={`도감 스튜디오 위치 - ${officeName}`}
               src={mapSrc}
               className="h-[360px] w-full sm:h-[430px]"
               loading="lazy"
@@ -44,8 +45,8 @@ export default function Contact() {
               <MapPin className="mt-1 shrink-0 text-mint-300" size={22} />
               <div>
                 <p className="text-sm font-black uppercase tracking-[0.18em] text-mint-300">Office</p>
-                <p className="mt-3 text-2xl font-black">서울스퀘어</p>
-                <p className="mt-2 text-sm leading-6 text-white/58">서울특별시 중구 한강대로 416</p>
+                <p className="mt-3 text-2xl font-black">{officeName}</p>
+                <p className="mt-2 text-sm leading-6 text-white/58">{officeAddress}</p>
               </div>
             </div>
 
